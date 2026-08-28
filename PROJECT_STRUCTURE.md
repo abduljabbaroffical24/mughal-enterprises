@@ -1,0 +1,47 @@
+.env.local.example
+README.md
+package.json
+tsconfig.json
+next.config.js
+tailwind.config.js
+postcss.config.js
+app/
+  layout.tsx
+  page.tsx
+  globals.css
+  cart/
+    page.tsx
+  wishlist/
+    page.tsx
+  account/
+    page.tsx
+  product/
+    [id]/
+      page.tsx
+  men/
+    page.tsx
+  women/
+    page.tsx
+  sale/
+    page.tsx
+  checkout/
+    page.tsx
+  new-arrivals/
+    page.tsx
+  collections/
+    page.tsx
+components/
+  Navbar.tsx
+  Hero.tsx
+  ProductCard.tsx
+  FeaturedCollections.tsx
+  NewArrivals.tsx
+  BestSellers.tsx
+  LimitedOffers.tsx
+  CustomerReviews.tsx
+  Newsletter.tsx
+  Footer.tsx
+context/
+  CartContext.tsx
+  WishlistContext.tsx
+  AuthContext.tsx
